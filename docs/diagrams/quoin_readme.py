@@ -118,10 +118,10 @@ def embed(body):
 
 # Quoin tokens (chrome) and Quoin chart palette (data marks); quoin/tokens.json.
 THEMES = {
-    "light": dict(paper="#FBFBFE", ink="#22232E", ink2="#5C5F78", rule="#D0D2E6", tint="#E4E5F3",
-                  series=["#33703F", "#0084A9", "#916A0B", "#90302B", "#23749E"]),
-    "dark": dict(paper="#12142A", ink="#E2E4F4", ink2="#A3A8C6", rule="#30365A", tint="#202542",
-                 series=["#6DA361", "#17A1C8", "#9C7300", "#D17276", "#559ACA"]),
+    "light": dict(paper="#F7FAF7", ink="#152428", ink2="#466065", rule="#C9D5CC", tint="#DEEAE3",
+                  series=["#426E33", "#0A5B87", "#93690D", "#892B1F", "#3A689E"]),
+    "dark": dict(paper="#0E1A1D", ink="#DCEBEB", ink2="#9FBABC", rule="#2A3E42", tint="#122023",
+                 series=["#67A466", "#429DCB", "#926E10", "#D2736C", "#4B94C2"]),
 }
 GREEN, BLUE, OCHRE, RED, STEEL = range(5)
 
